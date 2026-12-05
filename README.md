@@ -57,6 +57,15 @@ python3 harvest.py --db spack.sqlite repos --graphql
 python3 harvest.py --db spack.sqlite stats
 ```
 
+To count what the environments ask for, export them, and rebuild the Spack page of the site:
+
+```bash
+python3 spack_stats.py --out docs/data/spack.json   # packages, compilers, MPI, GPU variants, targets
+python3 dataset_spack.py                            # writes dataset-spack/
+```
+
+[dataset-spack/](dataset-spack/) holds the files with their text, permalinks, licenses and what was read from each.
+
 ## Dataset
 
 ```bash

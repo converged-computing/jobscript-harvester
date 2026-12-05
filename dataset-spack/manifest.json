@@ -1,0 +1,82 @@
+{
+ "name": "spack-environments",
+ "created": "2026-12-05",
+ "files_unique": 3328,
+ "files_unique_by_kind": {
+  "spack.yaml": 3047,
+  "spack.lock": 281
+ },
+ "occurrences": 5015,
+ "files_not_readable": 27,
+ "repos_found": 714,
+ "repos_scanned_ok": 699,
+ "repos_with_files": 645,
+ "repos_with_files_by_kind": {
+  "spack.yaml": 641,
+  "spack.lock": 91
+ },
+ "repos_with_metadata": 691,
+ "repos_with_files_and_license": 236,
+ "record_fields": {
+  "blob_sha": "git blob SHA-1 of the file content; the file's identity",
+  "kind": "spack.yaml or spack.lock",
+  "size": "content size in bytes",
+  "content": "the file text (UTF-8, undecodable bytes replaced)",
+  "n_occurrences": "number of (repository, path) places this exact content was found",
+  "occurrences": "list of {repo, commit, path, url, license}; url is a permalink at the scanned commit",
+  "parsed": "what spack_stats.py read from the file, or null if it could not be read"
+ },
+ "parsed_fields": {
+  "packages": "spack.yaml: packages asked for in specs; spack.lock: every package in the resolved build",
+  "root_names": "spack.lock only: the packages that were asked for",
+  "compilers": "compilers named",
+  "mpi": "MPI libraries named",
+  "gpu": "GPU variants switched on (+cuda, +rocm, ...)",
+  "targets": "target architectures named",
+  "os": "spack.lock only: operating systems of the resolved build",
+  "externals": "spack.yaml only: packages pointed at an install already on the machine",
+  "not_buildable": "spack.yaml only: at least one package is marked buildable: false",
+  "sections": "spack.yaml only: top-level sections present",
+  "unify": "spack.yaml only: the concretizer unify setting, if set",
+  "matrix": "spack.yaml only: specs use a matrix"
+ },
+ "index_columns": [
+  "blob_sha",
+  "kind",
+  "size",
+  "n_occurrences",
+  "repo",
+  "path",
+  "commit",
+  "license",
+  "readable",
+  "n_packages",
+  "packages",
+  "compilers",
+  "mpi",
+  "gpu",
+  "targets",
+  "os",
+  "externals"
+ ],
+ "files": [
+  {
+   "name": "environments.jsonl.gz",
+   "records": 3328,
+   "bytes": 12262789,
+   "sha256": "460e220ab8bf82233199595263d8d6f6c568c47b6369be7fae992609ffffc7f8"
+  },
+  {
+   "name": "index.csv.gz",
+   "records": 3328,
+   "bytes": 456868,
+   "sha256": "6203c27e2b6fdd19f66afb3a7832857aa11d2123cc5b7a6416969f0985c4cbcb"
+  },
+  {
+   "name": "repos.csv.gz",
+   "records": 714,
+   "bytes": 39619,
+   "sha256": "8d09a48139df1c88f37f0104bf703d94150d7dbaead286d26bd836f41ec9eba5"
+  }
+ ]
+}
