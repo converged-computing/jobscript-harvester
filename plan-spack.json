@@ -1,0 +1,178 @@
+{
+ "base": "NOT is:fork",
+ "directives": {
+  "spack_yaml": "path:/(^|\\/)spack\\.ya?ml$/",
+  "spack_lock": "path:/(^|\\/)spack\\.lock$/"
+ },
+ "split": [
+  {
+   "family": "archived",
+   "complement": true,
+   "values": [
+    "is:archived"
+   ]
+  },
+  {
+   "family": "section",
+   "complement": true,
+   "values": {
+    "spack_yaml": [
+     "\"view:\"",
+     "\"concretizer:\"",
+     "\"packages:\"",
+     "\"externals:\"",
+     "\"compilers:\"",
+     "\"mirrors:\"",
+     "\"definitions:\"",
+     "\"matrix:\"",
+     "\"include:\"",
+     "\"container:\"",
+     "\"ci:\"",
+     "\"develop:\"",
+     "\"repos:\"",
+     "\"modules:\"",
+     "\"config:\""
+    ],
+    "spack_lock": [
+     "\"lockfile-version\": 1",
+     "\"lockfile-version\": 2",
+     "\"lockfile-version\": 3",
+     "\"lockfile-version\": 4",
+     "\"lockfile-version\": 5",
+     "\"lockfile-version\": 6"
+    ]
+   }
+  },
+  {
+   "family": "path",
+   "complement": true,
+   "values": [
+    "path:environments",
+    "path:envs",
+    "path:env",
+    "path:.github",
+    "path:.gitlab",
+    "path:ci",
+    "path:docker",
+    "path:container",
+    "path:configs",
+    "path:config",
+    "path:share/spack",
+    "path:var/spack",
+    "path:tutorial",
+    "path:test",
+    "path:examples",
+    "path:scripts",
+    "path:deploy",
+    "path:stacks",
+    "path:systems",
+    "path:hosts"
+   ]
+  },
+  {
+   "family": "mpi",
+   "values": [
+    "openmpi",
+    "mpich",
+    "mvapich",
+    "cray-mpich",
+    "intel-oneapi-mpi",
+    "spectrum-mpi",
+    "cuda",
+    "rocm",
+    "hip",
+    "kokkos",
+    "raja",
+    "sycl"
+   ]
+  },
+  {
+   "family": "compiler",
+   "values": [
+    "gcc",
+    "llvm",
+    "clang",
+    "oneapi",
+    "intel",
+    "aocc",
+    "nvhpc",
+    "cce",
+    "apple-clang",
+    "xl"
+   ]
+  },
+  {
+   "family": "package",
+   "values": [
+    "hdf5",
+    "netcdf",
+    "petsc",
+    "trilinos",
+    "hypre",
+    "fftw",
+    "openblas",
+    "boost",
+    "cmake",
+    "python",
+    "py-torch",
+    "py-numpy",
+    "py-tensorflow",
+    "lammps",
+    "gromacs",
+    "openfoam",
+    "wrf",
+    "paraview",
+    "adios2",
+    "amrex",
+    "mfem",
+    "sundials",
+    "superlu",
+    "magma",
+    "umpire",
+    "caliper",
+    "hpctoolkit",
+    "tau",
+    "darshan",
+    "zlib",
+    "r",
+    "julia",
+    "go",
+    "rust",
+    "flux",
+    "slurm",
+    "libfabric",
+    "ucx"
+   ]
+  },
+  {
+   "family": "target",
+   "values": [
+    "x86_64",
+    "x86_64_v3",
+    "x86_64_v4",
+    "aarch64",
+    "ppc64le",
+    "zen",
+    "zen2",
+    "zen3",
+    "zen4",
+    "skylake",
+    "haswell",
+    "broadwell",
+    "icelake",
+    "sapphirerapids",
+    "neoverse",
+    "a64fx",
+    "ubuntu",
+    "rhel",
+    "centos",
+    "rocky",
+    "sles",
+    "cray",
+    "amzn",
+    "darwin",
+    "linux"
+   ]
+  }
+ ]
+}

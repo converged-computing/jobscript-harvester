@@ -41,3 +41,12 @@ def test_import_legacy_listing_and_fetch(tmp_path):
                        (harvest.LEGACY_SOURCE,)).fetchone()[0]
     assert repos > 11000
     assert db.execute("SELECT COUNT(*) FROM occurrences").fetchone()[0] >= 1
+
+
+@pytest.mark.network
+def test_scan_spack_keeps_only_environment_files():
+    r = scan.scan_repo_spack("spack/spack-tutorial", max_bytes=8_000_000)
+    assert r["status"] == "ok" and r["found"]
+    for sha, data, counts, mgrs, paths in r["found"]:
+        assert store.git_blob_sha(data) == sha and mgrs == ["spack"]
+        assert all(p.rsplit("/", 1)[-1] in ("spack.yaml", "spack.yml", "spack.lock") for p in paths)

@@ -21,6 +21,7 @@ RAW = "https://raw.githubusercontent.com"
 LEGACY_REPO = "converged-computing/jobspec-database"
 LEGACY_SOURCE = "jobspec-database"
 MAX_BYTES = 384 * 1024
+SPACK_MAX_BYTES = 8 * 1024 * 1024
 
 
 class GitHub:
@@ -218,9 +219,12 @@ def repos_to_scan(db, include_legacy, max_repo_kb, limit):
     return out[:limit]
 
 
-def scan(db, workers, include_legacy, max_repo_kb, limit, max_bytes):
+def scan(db, workers, include_legacy, max_repo_kb, limit, max_bytes, kind="jobscript"):
     """Clone and scan discovered repositories in parallel."""
-    from scan import scan_repo
+    from scan import scan_repo, scan_repo_spack
+
+    if kind == "spack":
+        scan_repo = scan_repo_spack
 
     repos = repos_to_scan(db, include_legacy, max_repo_kb, limit)
     with ThreadPoolExecutor(max_workers=workers) as pool:
@@ -452,6 +456,8 @@ def main():
     p.add_argument("--max-repo-kb", type=int, default=500_000)
     p.add_argument("--max-bytes", type=int, default=MAX_BYTES)
     p.add_argument("--include-legacy", action="store_true")
+    p.add_argument("--kind", default="jobscript", choices=["jobscript", "spack"],
+                   help="what to keep: files with directives, or spack.yaml and spack.lock")
     p = sub.add_parser("import-legacy", help="record repos from jobspec-database")
     p.add_argument("--fetch", action="store_true", help="also fetch and keep script contents")
     p.add_argument("--limit", type=int, default=1_000_000)
@@ -493,8 +499,10 @@ def main():
         else:
             print("repos", fetch_repos(db, GitHub(token), args.limit))
     elif args.cmd == "scan":
+        if args.kind == "spack" and args.max_bytes == MAX_BYTES:
+            args.max_bytes = SPACK_MAX_BYTES  # lock files are large
         print("scanned", scan(db, args.workers, args.include_legacy, args.max_repo_kb,
-                              args.limit, args.max_bytes))
+                              args.limit, args.max_bytes, args.kind))
     elif args.cmd == "import-legacy":
         print("legacy files, fetched: %d, %d" % import_legacy(db, args.fetch, args.limit,
                                                               args.max_bytes))

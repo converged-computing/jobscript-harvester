@@ -46,6 +46,17 @@ Labels come from the directives alone, read the way each manager reads them. For
 
 There is also an optional step to ask a model for labels that directives can't give you, such as the application and software a script runs. See `harvest.py soft-label` and `harvest.py agree`.
 
+## Spack environments
+
+The same tools can collect Spack environments (`spack.yaml`, and `spack.lock` where a repository has one). These are found by file name, so the search uses its own plan and the scan downloads only those files:
+
+```bash
+python3 harvest.py --db spack.sqlite search --plan plan-spack.json
+python3 harvest.py --db spack.sqlite scan --kind spack --workers 8
+python3 harvest.py --db spack.sqlite repos --graphql
+python3 harvest.py --db spack.sqlite stats
+```
+
 ## Dataset
 
 ```bash

@@ -6,9 +6,12 @@ import subprocess
 import tempfile
 import threading
 
-from detect import detect, managers
+from detect import detect, detect_spack, managers, spack_kind
 
 GIT_ENV = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GIT_NO_LAZY_FETCH": "1"}
+# For files picked by name the clone holds no file contents, and git fetches the
+# few that are read.
+LAZY_ENV = {k: v for k, v in GIT_ENV.items() if k != "GIT_NO_LAZY_FETCH"}
 SKIP_MODES = {"120000", "160000"}  # symlinks and submodules
 
 
@@ -43,9 +46,9 @@ def present_blobs(repo_dir):
     return out
 
 
-def read_blobs(repo_dir, shas):
+def read_blobs(repo_dir, shas, env=GIT_ENV):
     """Yield (sha, bytes) for each sha using one git cat-file --batch process."""
-    proc = subprocess.Popen(["git", "cat-file", "--batch"], cwd=repo_dir, env=GIT_ENV,
+    proc = subprocess.Popen(["git", "cat-file", "--batch"], cwd=repo_dir, env=env,
                             stdin=subprocess.PIPE, stdout=subprocess.PIPE)
 
     def feed():
@@ -89,6 +92,42 @@ def scan_repo(repo, max_bytes, timeout=300):
             mgrs = managers(counts)
             if mgrs:
                 result["found"].append((sha, data, counts, mgrs, tree[sha]))
+    except subprocess.TimeoutExpired:
+        result["status"] = "timeout"
+    except subprocess.CalledProcessError as err:
+        result["status"] = "git_error: " + err.stderr.decode(errors="replace").strip()[:200]
+    finally:
+        shutil.rmtree(workdir, ignore_errors=True)
+    return result
+
+
+def scan_repo_spack(repo, max_bytes, timeout=300):
+    """Clone repo without file contents and return its Spack environment files.
+
+    Files are picked by name (spack.yaml, spack.lock), so only those are
+    downloaded. The result has the same form as scan_repo's.
+    """
+    workdir = tempfile.mkdtemp(prefix="scan-")
+    dest = os.path.join(workdir, "repo")
+    result = {"repo": repo, "status": "ok", "commit": None, "found": [],
+              "blobs_read": 0, "blobs_skipped": 0}
+    try:
+        git(["clone", "--quiet", "--depth", "1", "--filter=blob:none",
+             "--no-checkout", f"https://github.com/{repo}.git", dest], timeout=timeout)
+        result["commit"] = git(["rev-parse", "HEAD"], cwd=dest).decode().strip()
+        tree = {sha: [p for p in paths if spack_kind(p)]
+                for sha, paths in tree_blobs(dest).items()}
+        tree = {sha: paths for sha, paths in tree.items() if paths}
+        for sha, data in read_blobs(dest, list(tree), env=LAZY_ENV):
+            result["blobs_read"] += 1
+            if len(data) > max_bytes or b"\x00" in data:
+                result["blobs_skipped"] += 1
+                continue
+            counts = {}
+            for path in tree[sha]:
+                counts.update(detect_spack(path, data.decode("utf-8", errors="replace")))
+            if counts:
+                result["found"].append((sha, data, counts, ["spack"], tree[sha]))
     except subprocess.TimeoutExpired:
         result["status"] = "timeout"
     except subprocess.CalledProcessError as err:

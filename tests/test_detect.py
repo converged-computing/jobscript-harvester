@@ -63,3 +63,14 @@ def test_cobalt_doc_example():
 
 def test_oar_doc_example():
     assert detect(read("oar_grid5000_doc.sh")) == {"oar_directive": 6}
+
+
+def test_spack_files_are_found_by_name_and_content():
+    from detect import detect_spack, spack_kind
+    assert spack_kind("a/b/spack.yaml") == "spack_env" and spack_kind("spack.lock") == "spack_lock"
+    assert spack_kind("a/myspack.yaml") is None and spack_kind("spack.yaml.j2") is None
+    assert detect_spack("env/spack.yaml", "# an env\nspack:\n  specs: [hdf5+mpi]\n") == {"spack_env": 1}
+    assert detect_spack("env/spack.yaml", "env:\n  specs: []\n") == {"spack_env": 1}
+    assert detect_spack("env/spack.yaml", "name: not an environment\n") == {}
+    assert detect_spack("spack.lock", '{"_meta": {}, "roots": [], "concrete_specs": {}}') == {"spack_lock": 1}
+    assert detect_spack("spack.lock", "not json") == {}
