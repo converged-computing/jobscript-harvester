@@ -1,0 +1,2744 @@
+{
+ "generated": "2026-12-05",
+ "note": "Counts are by files and by repositories that hold at least one such file. Use the repository counts: one repository can hold thousands of files. Found by GitHub code search, public repositories that are not forks.",
+ "search": {
+  "queries": 3888,
+  "hits": 150913,
+  "repos_found": 714
+ },
+ "scans": {
+  "git_error": 14,
+  "ok": 699,
+  "timeout": 1
+ },
+ "files_not_readable": {
+  "yaml": 27
+ },
+ "largest_repositories": [
+  [
+   "spack/spack-stack-catalog",
+   2989
+  ],
+  [
+   "floquet/builds",
+   553
+  ],
+  [
+   "autamus/registry",
+   212
+  ],
+  [
+   "jerrygreenberg2/sdsc",
+   209
+  ],
+  [
+   "spack/spack-configs",
+   205
+  ],
+  [
+   "RMeli/my-spack",
+   187
+  ],
+  [
+   "orgitcog/org-llnl",
+   153
+  ],
+  [
+   "UO-OACISS/e4s",
+   109
+  ],
+  [
+   "WAAutoMaton/spack",
+   105
+  ],
+  [
+   "openbraininstitute/spack",
+   103
+  ]
+ ],
+ "spack_yaml": {
+  "files": 4705,
+  "unique_files": 3022,
+  "repos": 636,
+  "compiler": [
+   {
+    "name": "(none named)",
+    "repos": 443,
+    "files": 2134,
+    "pct_of_repos": 69.65,
+    "pct_of_files": 45.36
+   },
+   {
+    "name": "gcc",
+    "repos": 229,
+    "files": 2167,
+    "pct_of_repos": 36.01,
+    "pct_of_files": 46.06
+   },
+   {
+    "name": "clang",
+    "repos": 53,
+    "files": 380,
+    "pct_of_repos": 8.33,
+    "pct_of_files": 8.08
+   },
+   {
+    "name": "nvhpc",
+    "repos": 31,
+    "files": 184,
+    "pct_of_repos": 4.87,
+    "pct_of_files": 3.91
+   },
+   {
+    "name": "cce",
+    "repos": 27,
+    "files": 154,
+    "pct_of_repos": 4.25,
+    "pct_of_files": 3.27
+   },
+   {
+    "name": "oneapi",
+    "repos": 23,
+    "files": 119,
+    "pct_of_repos": 3.62,
+    "pct_of_files": 2.53
+   },
+   {
+    "name": "intel",
+    "repos": 21,
+    "files": 207,
+    "pct_of_repos": 3.3,
+    "pct_of_files": 4.4
+   },
+   {
+    "name": "c",
+    "repos": 15,
+    "files": 36,
+    "pct_of_repos": 2.36,
+    "pct_of_files": 0.77
+   },
+   {
+    "name": "compilers",
+    "repos": 13,
+    "files": 63,
+    "pct_of_repos": 2.04,
+    "pct_of_files": 1.34
+   },
+   {
+    "name": "apple-clang",
+    "repos": 13,
+    "files": 53,
+    "pct_of_repos": 2.04,
+    "pct_of_files": 1.13
+   },
+   {
+    "name": "xl",
+    "repos": 10,
+    "files": 64,
+    "pct_of_repos": 1.57,
+    "pct_of_files": 1.36
+   },
+   {
+    "name": "cxx",
+    "repos": 9,
+    "files": 11,
+    "pct_of_repos": 1.42,
+    "pct_of_files": 0.23
+   },
+   {
+    "name": "fortran",
+    "repos": 8,
+    "files": 15,
+    "pct_of_repos": 1.26,
+    "pct_of_files": 0.32
+   },
+   {
+    "name": "rocmcc",
+    "repos": 8,
+    "files": 11,
+    "pct_of_repos": 1.26,
+    "pct_of_files": 0.23
+   },
+   {
+    "name": "aocc",
+    "repos": 7,
+    "files": 63,
+    "pct_of_repos": 1.1,
+    "pct_of_files": 1.34
+   },
+   {
+    "name": "pgi",
+    "repos": 6,
+    "files": 61,
+    "pct_of_repos": 0.94,
+    "pct_of_files": 1.3
+   },
+   {
+    "name": "dpcpp",
+    "repos": 5,
+    "files": 32,
+    "pct_of_repos": 0.79,
+    "pct_of_files": 0.68
+   },
+   {
+    "name": "llvm-amdgpu",
+    "repos": 5,
+    "files": 8,
+    "pct_of_repos": 0.79,
+    "pct_of_files": 0.17
+   },
+   {
+    "name": "gcc_all",
+    "repos": 5,
+    "files": 7,
+    "pct_of_repos": 0.79,
+    "pct_of_files": 0.15
+   },
+   {
+    "name": "xl_r",
+    "repos": 4,
+    "files": 6,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.13
+   },
+   {
+    "name": "llvm",
+    "repos": 4,
+    "files": 5,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.11
+   },
+   {
+    "name": "blas",
+    "repos": 4,
+    "files": 4,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.09
+   },
+   {
+    "name": "lapack",
+    "repos": 4,
+    "files": 4,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.09
+   },
+   {
+    "name": "core_compiler",
+    "repos": 3,
+    "files": 27,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.57
+   },
+   {
+    "name": "nag",
+    "repos": 3,
+    "files": 26,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.55
+   },
+   {
+    "name": "clang-14",
+    "repos": 3,
+    "files": 3,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "clang-16",
+    "repos": 3,
+    "files": 3,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "clang-16-ibm",
+    "repos": 3,
+    "files": 3,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "intel-oneapi-compilers",
+    "repos": 3,
+    "files": 3,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "gnu_compilers",
+    "repos": 2,
+    "files": 8,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.17
+   },
+   {
+    "name": "intel_compilers",
+    "repos": 2,
+    "files": 8,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.17
+   },
+   {
+    "name": "intelgpu_compilers",
+    "repos": 2,
+    "files": 8,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.17
+   },
+   {
+    "name": "oneapi_compilers_classic",
+    "repos": 2,
+    "files": 8,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.17
+   },
+   {
+    "name": "gcc_stable_compiler",
+    "repos": 2,
+    "files": 6,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.13
+   },
+   {
+    "name": "clang-19-gcc-13",
+    "repos": 2,
+    "files": 4,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.09
+   },
+   {
+    "name": "oneapi-2025-gcc-10",
+    "repos": 2,
+    "files": 4,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.09
+   },
+   {
+    "name": "intel_stable_compiler",
+    "repos": 2,
+    "files": 3,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "cce_all",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.04
+   },
+   {
+    "name": "clang-18-gcc-13",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.04
+   },
+   {
+    "name": "fj",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.04
+   }
+  ],
+  "external": [
+   {
+    "name": "gcc",
+    "repos": 64,
+    "files": 181,
+    "pct_of_repos": 10.06,
+    "pct_of_files": 3.85
+   },
+   {
+    "name": "cmake",
+    "repos": 61,
+    "files": 418,
+    "pct_of_repos": 9.59,
+    "pct_of_files": 8.88
+   },
+   {
+    "name": "perl",
+    "repos": 44,
+    "files": 323,
+    "pct_of_repos": 6.92,
+    "pct_of_files": 6.87
+   },
+   {
+    "name": "openssl",
+    "repos": 43,
+    "files": 292,
+    "pct_of_repos": 6.76,
+    "pct_of_files": 6.21
+   },
+   {
+    "name": "cuda",
+    "repos": 43,
+    "files": 200,
+    "pct_of_repos": 6.76,
+    "pct_of_files": 4.25
+   },
+   {
+    "name": "m4",
+    "repos": 37,
+    "files": 291,
+    "pct_of_repos": 5.82,
+    "pct_of_files": 6.18
+   },
+   {
+    "name": "autoconf",
+    "repos": 37,
+    "files": 246,
+    "pct_of_repos": 5.82,
+    "pct_of_files": 5.23
+   },
+   {
+    "name": "git",
+    "repos": 37,
+    "files": 164,
+    "pct_of_repos": 5.82,
+    "pct_of_files": 3.49
+   },
+   {
+    "name": "gmake",
+    "repos": 36,
+    "files": 160,
+    "pct_of_repos": 5.66,
+    "pct_of_files": 3.4
+   },
+   {
+    "name": "libfabric",
+    "repos": 35,
+    "files": 204,
+    "pct_of_repos": 5.5,
+    "pct_of_files": 4.34
+   },
+   {
+    "name": "cray-mpich",
+    "repos": 35,
+    "files": 173,
+    "pct_of_repos": 5.5,
+    "pct_of_files": 3.68
+   },
+   {
+    "name": "libtool",
+    "repos": 34,
+    "files": 242,
+    "pct_of_repos": 5.35,
+    "pct_of_files": 5.14
+   },
+   {
+    "name": "automake",
+    "repos": 34,
+    "files": 240,
+    "pct_of_repos": 5.35,
+    "pct_of_files": 5.1
+   },
+   {
+    "name": "python",
+    "repos": 33,
+    "files": 219,
+    "pct_of_repos": 5.19,
+    "pct_of_files": 4.65
+   },
+   {
+    "name": "tar",
+    "repos": 31,
+    "files": 246,
+    "pct_of_repos": 4.87,
+    "pct_of_files": 5.23
+   },
+   {
+    "name": "pkg-config",
+    "repos": 31,
+    "files": 216,
+    "pct_of_repos": 4.87,
+    "pct_of_files": 4.59
+   },
+   {
+    "name": "llvm-amdgpu",
+    "repos": 30,
+    "files": 132,
+    "pct_of_repos": 4.72,
+    "pct_of_files": 2.81
+   },
+   {
+    "name": "openssh",
+    "repos": 29,
+    "files": 173,
+    "pct_of_repos": 4.56,
+    "pct_of_files": 3.68
+   },
+   {
+    "name": "openmpi",
+    "repos": 28,
+    "files": 147,
+    "pct_of_repos": 4.4,
+    "pct_of_files": 3.12
+   },
+   {
+    "name": "findutils",
+    "repos": 27,
+    "files": 189,
+    "pct_of_repos": 4.25,
+    "pct_of_files": 4.02
+   },
+   {
+    "name": "hip",
+    "repos": 27,
+    "files": 133,
+    "pct_of_repos": 4.25,
+    "pct_of_files": 2.83
+   },
+   {
+    "name": "hsa-rocr-dev",
+    "repos": 27,
+    "files": 129,
+    "pct_of_repos": 4.25,
+    "pct_of_files": 2.74
+   },
+   {
+    "name": "diffutils",
+    "repos": 26,
+    "files": 193,
+    "pct_of_repos": 4.09,
+    "pct_of_files": 4.1
+   },
+   {
+    "name": "curl",
+    "repos": 25,
+    "files": 127,
+    "pct_of_repos": 3.93,
+    "pct_of_files": 2.7
+   },
+   {
+    "name": "flex",
+    "repos": 23,
+    "files": 121,
+    "pct_of_repos": 3.62,
+    "pct_of_files": 2.57
+   },
+   {
+    "name": "groff",
+    "repos": 22,
+    "files": 131,
+    "pct_of_repos": 3.46,
+    "pct_of_files": 2.78
+   },
+   {
+    "name": "bison",
+    "repos": 22,
+    "files": 122,
+    "pct_of_repos": 3.46,
+    "pct_of_files": 2.59
+   },
+   {
+    "name": "binutils",
+    "repos": 21,
+    "files": 132,
+    "pct_of_repos": 3.3,
+    "pct_of_files": 2.81
+   },
+   {
+    "name": "zlib",
+    "repos": 21,
+    "files": 114,
+    "pct_of_repos": 3.3,
+    "pct_of_files": 2.42
+   },
+   {
+    "name": "ncurses",
+    "repos": 21,
+    "files": 108,
+    "pct_of_repos": 3.3,
+    "pct_of_files": 2.3
+   },
+   {
+    "name": "coreutils",
+    "repos": 21,
+    "files": 85,
+    "pct_of_repos": 3.3,
+    "pct_of_files": 1.81
+   },
+   {
+    "name": "gawk",
+    "repos": 21,
+    "files": 82,
+    "pct_of_repos": 3.3,
+    "pct_of_files": 1.74
+   },
+   {
+    "name": "rdma-core",
+    "repos": 21,
+    "files": 75,
+    "pct_of_repos": 3.3,
+    "pct_of_files": 1.59
+   },
+   {
+    "name": "slurm",
+    "repos": 20,
+    "files": 140,
+    "pct_of_repos": 3.14,
+    "pct_of_files": 2.98
+   },
+   {
+    "name": "rocblas",
+    "repos": 20,
+    "files": 116,
+    "pct_of_repos": 3.14,
+    "pct_of_files": 2.47
+   },
+   {
+    "name": "gettext",
+    "repos": 19,
+    "files": 167,
+    "pct_of_repos": 2.99,
+    "pct_of_files": 3.55
+   },
+   {
+    "name": "rocprim",
+    "repos": 19,
+    "files": 112,
+    "pct_of_repos": 2.99,
+    "pct_of_files": 2.38
+   },
+   {
+    "name": "rocm-device-libs",
+    "repos": 19,
+    "files": 110,
+    "pct_of_repos": 2.99,
+    "pct_of_files": 2.34
+   },
+   {
+    "name": "rocsolver",
+    "repos": 19,
+    "files": 110,
+    "pct_of_repos": 2.99,
+    "pct_of_files": 2.34
+   },
+   {
+    "name": "rocsparse",
+    "repos": 19,
+    "files": 110,
+    "pct_of_repos": 2.99,
+    "pct_of_files": 2.34
+   }
+  ],
+  "feature": [
+   {
+    "name": "names an external package",
+    "repos": 153,
+    "files": 937,
+    "pct_of_repos": 24.06,
+    "pct_of_files": 19.91
+   },
+   {
+    "name": "marks a package not buildable",
+    "repos": 129,
+    "files": 833,
+    "pct_of_repos": 20.28,
+    "pct_of_files": 17.7
+   },
+   {
+    "name": "uses a spec matrix",
+    "repos": 62,
+    "files": 1094,
+    "pct_of_repos": 9.75,
+    "pct_of_files": 23.25
+   },
+   {
+    "name": "no specs listed",
+    "repos": 53,
+    "files": 456,
+    "pct_of_repos": 8.33,
+    "pct_of_files": 9.69
+   }
+  ],
+  "gpu variant": [
+   {
+    "name": "(any)",
+    "repos": 153,
+    "files": 1059,
+    "pct_of_repos": 24.06,
+    "pct_of_files": 22.51
+   },
+   {
+    "name": "+cuda",
+    "repos": 132,
+    "files": 833,
+    "pct_of_repos": 20.75,
+    "pct_of_files": 17.7
+   },
+   {
+    "name": "cuda_arch",
+    "repos": 100,
+    "files": 730,
+    "pct_of_repos": 15.72,
+    "pct_of_files": 15.52
+   },
+   {
+    "name": "+rocm",
+    "repos": 48,
+    "files": 300,
+    "pct_of_repos": 7.55,
+    "pct_of_files": 6.38
+   },
+   {
+    "name": "+opencl",
+    "repos": 11,
+    "files": 29,
+    "pct_of_repos": 1.73,
+    "pct_of_files": 0.62
+   },
+   {
+    "name": "+sycl",
+    "repos": 10,
+    "files": 41,
+    "pct_of_repos": 1.57,
+    "pct_of_files": 0.87
+   },
+   {
+    "name": "+hip",
+    "repos": 4,
+    "files": 21,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.45
+   }
+  ],
+  "mpi": [
+   {
+    "name": "(none named)",
+    "repos": 438,
+    "files": 2450,
+    "pct_of_repos": 68.87,
+    "pct_of_files": 52.07
+   },
+   {
+    "name": "openmpi",
+    "repos": 176,
+    "files": 1150,
+    "pct_of_repos": 27.67,
+    "pct_of_files": 24.44
+   },
+   {
+    "name": "mpich",
+    "repos": 101,
+    "files": 1077,
+    "pct_of_repos": 15.88,
+    "pct_of_files": 22.89
+   },
+   {
+    "name": "cray-mpich",
+    "repos": 50,
+    "files": 239,
+    "pct_of_repos": 7.86,
+    "pct_of_files": 5.08
+   },
+   {
+    "name": "nvhpc",
+    "repos": 34,
+    "files": 289,
+    "pct_of_repos": 5.35,
+    "pct_of_files": 6.14
+   },
+   {
+    "name": "mvapich2",
+    "repos": 26,
+    "files": 235,
+    "pct_of_repos": 4.09,
+    "pct_of_files": 4.99
+   },
+   {
+    "name": "spectrum-mpi",
+    "repos": 21,
+    "files": 90,
+    "pct_of_repos": 3.3,
+    "pct_of_files": 1.91
+   },
+   {
+    "name": "intel-oneapi-mpi",
+    "repos": 18,
+    "files": 90,
+    "pct_of_repos": 2.83,
+    "pct_of_files": 1.91
+   },
+   {
+    "name": "intel-mpi",
+    "repos": 11,
+    "files": 87,
+    "pct_of_repos": 1.73,
+    "pct_of_files": 1.85
+   },
+   {
+    "name": "hpcx-mpi",
+    "repos": 4,
+    "files": 8,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.17
+   },
+   {
+    "name": "mvapich",
+    "repos": 3,
+    "files": 4,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.09
+   },
+   {
+    "name": "mvapich2-gdr",
+    "repos": 2,
+    "files": 3,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "cray-mpich-binary",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 0.16,
+    "pct_of_files": 0.02
+   },
+   {
+    "name": "fujitsu-mpi",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 0.16,
+    "pct_of_files": 0.02
+   }
+  ],
+  "package": [
+   {
+    "name": "cmake",
+    "repos": 205,
+    "files": 772,
+    "pct_of_repos": 32.23,
+    "pct_of_files": 16.41
+   },
+   {
+    "name": "python",
+    "repos": 134,
+    "files": 493,
+    "pct_of_repos": 21.07,
+    "pct_of_files": 10.48
+   },
+   {
+    "name": "hdf5",
+    "repos": 127,
+    "files": 1010,
+    "pct_of_repos": 19.97,
+    "pct_of_files": 21.47
+   },
+   {
+    "name": "openmpi",
+    "repos": 121,
+    "files": 825,
+    "pct_of_repos": 19.03,
+    "pct_of_files": 17.53
+   },
+   {
+    "name": "gcc",
+    "repos": 92,
+    "files": 467,
+    "pct_of_repos": 14.47,
+    "pct_of_files": 9.93
+   },
+   {
+    "name": "boost",
+    "repos": 71,
+    "files": 284,
+    "pct_of_repos": 11.16,
+    "pct_of_files": 6.04
+   },
+   {
+    "name": "cuda",
+    "repos": 67,
+    "files": 214,
+    "pct_of_repos": 10.53,
+    "pct_of_files": 4.55
+   },
+   {
+    "name": "mpich",
+    "repos": 65,
+    "files": 427,
+    "pct_of_repos": 10.22,
+    "pct_of_files": 9.08
+   },
+   {
+    "name": "py-pip",
+    "repos": 62,
+    "files": 273,
+    "pct_of_repos": 9.75,
+    "pct_of_files": 5.8
+   },
+   {
+    "name": "fftw",
+    "repos": 60,
+    "files": 263,
+    "pct_of_repos": 9.43,
+    "pct_of_files": 5.59
+   },
+   {
+    "name": "git",
+    "repos": 57,
+    "files": 263,
+    "pct_of_repos": 8.96,
+    "pct_of_files": 5.59
+   },
+   {
+    "name": "py-numpy",
+    "repos": 56,
+    "files": 298,
+    "pct_of_repos": 8.81,
+    "pct_of_files": 6.33
+   },
+   {
+    "name": "petsc",
+    "repos": 55,
+    "files": 623,
+    "pct_of_repos": 8.65,
+    "pct_of_files": 13.24
+   },
+   {
+    "name": "openblas",
+    "repos": 53,
+    "files": 249,
+    "pct_of_repos": 8.33,
+    "pct_of_files": 5.29
+   },
+   {
+    "name": "netcdf-c",
+    "repos": 53,
+    "files": 224,
+    "pct_of_repos": 8.33,
+    "pct_of_files": 4.76
+   },
+   {
+    "name": "ninja",
+    "repos": 52,
+    "files": 465,
+    "pct_of_repos": 8.18,
+    "pct_of_files": 9.88
+   },
+   {
+    "name": "adios2",
+    "repos": 48,
+    "files": 563,
+    "pct_of_repos": 7.55,
+    "pct_of_files": 11.97
+   },
+   {
+    "name": "netcdf-fortran",
+    "repos": 47,
+    "files": 204,
+    "pct_of_repos": 7.39,
+    "pct_of_files": 4.34
+   },
+   {
+    "name": "kokkos",
+    "repos": 45,
+    "files": 604,
+    "pct_of_repos": 7.08,
+    "pct_of_files": 12.84
+   },
+   {
+    "name": "llvm",
+    "repos": 43,
+    "files": 327,
+    "pct_of_repos": 6.76,
+    "pct_of_files": 6.95
+   },
+   {
+    "name": "py-scipy",
+    "repos": 43,
+    "files": 312,
+    "pct_of_repos": 6.76,
+    "pct_of_files": 6.63
+   },
+   {
+    "name": "eigen",
+    "repos": 42,
+    "files": 160,
+    "pct_of_repos": 6.6,
+    "pct_of_files": 3.4
+   },
+   {
+    "name": "mpi",
+    "repos": 42,
+    "files": 111,
+    "pct_of_repos": 6.6,
+    "pct_of_files": 2.36
+   },
+   {
+    "name": "py-mpi4py",
+    "repos": 41,
+    "files": 111,
+    "pct_of_repos": 6.45,
+    "pct_of_files": 2.36
+   },
+   {
+    "name": "py-pandas",
+    "repos": 37,
+    "files": 135,
+    "pct_of_repos": 5.82,
+    "pct_of_files": 2.87
+   },
+   {
+    "name": "mfem",
+    "repos": 36,
+    "files": 645,
+    "pct_of_repos": 5.66,
+    "pct_of_files": 13.71
+   },
+   {
+    "name": "hypre",
+    "repos": 35,
+    "files": 658,
+    "pct_of_repos": 5.5,
+    "pct_of_files": 13.99
+   },
+   {
+    "name": "py-matplotlib",
+    "repos": 35,
+    "files": 226,
+    "pct_of_repos": 5.5,
+    "pct_of_files": 4.8
+   },
+   {
+    "name": "graphviz",
+    "repos": 35,
+    "files": 115,
+    "pct_of_repos": 5.5,
+    "pct_of_files": 2.44
+   },
+   {
+    "name": "nlohmann-json",
+    "repos": 35,
+    "files": 111,
+    "pct_of_repos": 5.5,
+    "pct_of_files": 2.36
+   },
+   {
+    "name": "mochi-thallium",
+    "repos": 35,
+    "files": 109,
+    "pct_of_repos": 5.5,
+    "pct_of_files": 2.32
+   },
+   {
+    "name": "doxygen",
+    "repos": 35,
+    "files": 73,
+    "pct_of_repos": 5.5,
+    "pct_of_files": 1.55
+   },
+   {
+    "name": "py-sphinx",
+    "repos": 34,
+    "files": 96,
+    "pct_of_repos": 5.35,
+    "pct_of_files": 2.04
+   },
+   {
+    "name": "caliper",
+    "repos": 33,
+    "files": 621,
+    "pct_of_repos": 5.19,
+    "pct_of_files": 13.2
+   },
+   {
+    "name": "trilinos",
+    "repos": 33,
+    "files": 589,
+    "pct_of_repos": 5.19,
+    "pct_of_files": 12.52
+   },
+   {
+    "name": "openpmd-api",
+    "repos": 33,
+    "files": 477,
+    "pct_of_repos": 5.19,
+    "pct_of_files": 10.14
+   },
+   {
+    "name": "parallel-netcdf",
+    "repos": 33,
+    "files": 449,
+    "pct_of_repos": 5.19,
+    "pct_of_files": 9.54
+   },
+   {
+    "name": "netlib-scalapack",
+    "repos": 31,
+    "files": 485,
+    "pct_of_repos": 4.87,
+    "pct_of_files": 10.31
+   },
+   {
+    "name": "hpctoolkit",
+    "repos": 31,
+    "files": 435,
+    "pct_of_repos": 4.87,
+    "pct_of_files": 9.25
+   },
+   {
+    "name": "gmake",
+    "repos": 31,
+    "files": 119,
+    "pct_of_repos": 4.87,
+    "pct_of_files": 2.53
+   }
+  ],
+  "section": [
+   {
+    "name": "specs",
+    "repos": 618,
+    "files": 4495,
+    "pct_of_repos": 97.17,
+    "pct_of_files": 95.54
+   },
+   {
+    "name": "view",
+    "repos": 493,
+    "files": 3765,
+    "pct_of_repos": 77.52,
+    "pct_of_files": 80.02
+   },
+   {
+    "name": "concretizer",
+    "repos": 454,
+    "files": 2100,
+    "pct_of_repos": 71.38,
+    "pct_of_files": 44.63
+   },
+   {
+    "name": "packages",
+    "repos": 388,
+    "files": 2800,
+    "pct_of_repos": 61.01,
+    "pct_of_files": 59.51
+   },
+   {
+    "name": "config",
+    "repos": 227,
+    "files": 1854,
+    "pct_of_repos": 35.69,
+    "pct_of_files": 39.4
+   },
+   {
+    "name": "repos",
+    "repos": 163,
+    "files": 711,
+    "pct_of_repos": 25.63,
+    "pct_of_files": 15.11
+   },
+   {
+    "name": "modules",
+    "repos": 127,
+    "files": 751,
+    "pct_of_repos": 19.97,
+    "pct_of_files": 15.96
+   },
+   {
+    "name": "mirrors",
+    "repos": 112,
+    "files": 1218,
+    "pct_of_repos": 17.61,
+    "pct_of_files": 25.89
+   },
+   {
+    "name": "compilers",
+    "repos": 101,
+    "files": 881,
+    "pct_of_repos": 15.88,
+    "pct_of_files": 18.72
+   },
+   {
+    "name": "definitions",
+    "repos": 94,
+    "files": 1180,
+    "pct_of_repos": 14.78,
+    "pct_of_files": 25.08
+   },
+   {
+    "name": "include",
+    "repos": 72,
+    "files": 707,
+    "pct_of_repos": 11.32,
+    "pct_of_files": 15.03
+   },
+   {
+    "name": "develop",
+    "repos": 65,
+    "files": 297,
+    "pct_of_repos": 10.22,
+    "pct_of_files": 6.31
+   },
+   {
+    "name": "container",
+    "repos": 42,
+    "files": 125,
+    "pct_of_repos": 6.6,
+    "pct_of_files": 2.66
+   },
+   {
+    "name": "upstreams",
+    "repos": 33,
+    "files": 182,
+    "pct_of_repos": 5.19,
+    "pct_of_files": 3.87
+   },
+   {
+    "name": "gitlab-ci",
+    "repos": 17,
+    "files": 653,
+    "pct_of_repos": 2.67,
+    "pct_of_files": 13.88
+   },
+   {
+    "name": "cdash",
+    "repos": 15,
+    "files": 761,
+    "pct_of_repos": 2.36,
+    "pct_of_files": 16.17
+   },
+   {
+    "name": "toolchains",
+    "repos": 10,
+    "files": 36,
+    "pct_of_repos": 1.57,
+    "pct_of_files": 0.77
+   },
+   {
+    "name": "ci",
+    "repos": 9,
+    "files": 155,
+    "pct_of_repos": 1.42,
+    "pct_of_files": 3.29
+   },
+   {
+    "name": "env_vars",
+    "repos": 4,
+    "files": 7,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.15
+   }
+  ],
+  "size": [
+   {
+    "name": "6-20",
+    "repos": 262,
+    "files": 1275,
+    "pct_of_repos": 41.19,
+    "pct_of_files": 27.1
+   },
+   {
+    "name": "2-5",
+    "repos": 255,
+    "files": 947,
+    "pct_of_repos": 40.09,
+    "pct_of_files": 20.13
+   },
+   {
+    "name": "1",
+    "repos": 173,
+    "files": 1096,
+    "pct_of_repos": 27.2,
+    "pct_of_files": 23.29
+   },
+   {
+    "name": "21-100",
+    "repos": 65,
+    "files": 773,
+    "pct_of_repos": 10.22,
+    "pct_of_files": 16.43
+   },
+   {
+    "name": "0",
+    "repos": 53,
+    "files": 456,
+    "pct_of_repos": 8.33,
+    "pct_of_files": 9.69
+   },
+   {
+    "name": "more than 100",
+    "repos": 19,
+    "files": 158,
+    "pct_of_repos": 2.99,
+    "pct_of_files": 3.36
+   }
+  ],
+  "target": [
+   {
+    "name": "(none named)",
+    "repos": 515,
+    "files": 2740,
+    "pct_of_repos": 80.97,
+    "pct_of_files": 58.24
+   },
+   {
+    "name": "x86_64",
+    "repos": 89,
+    "files": 902,
+    "pct_of_repos": 13.99,
+    "pct_of_files": 19.17
+   },
+   {
+    "name": "x86_64_v3",
+    "repos": 58,
+    "files": 198,
+    "pct_of_repos": 9.12,
+    "pct_of_files": 4.21
+   },
+   {
+    "name": "zen3",
+    "repos": 30,
+    "files": 207,
+    "pct_of_repos": 4.72,
+    "pct_of_files": 4.4
+   },
+   {
+    "name": "aarch64",
+    "repos": 23,
+    "files": 99,
+    "pct_of_repos": 3.62,
+    "pct_of_files": 2.1
+   },
+   {
+    "name": "x86_64_v4",
+    "repos": 17,
+    "files": 62,
+    "pct_of_repos": 2.67,
+    "pct_of_files": 1.32
+   },
+   {
+    "name": "ppc64le",
+    "repos": 14,
+    "files": 154,
+    "pct_of_repos": 2.2,
+    "pct_of_files": 3.27
+   },
+   {
+    "name": "zen2",
+    "repos": 9,
+    "files": 46,
+    "pct_of_repos": 1.42,
+    "pct_of_files": 0.98
+   },
+   {
+    "name": "ivybridge",
+    "repos": 8,
+    "files": 52,
+    "pct_of_repos": 1.26,
+    "pct_of_files": 1.11
+   },
+   {
+    "name": "zen4",
+    "repos": 8,
+    "files": 23,
+    "pct_of_repos": 1.26,
+    "pct_of_files": 0.49
+   },
+   {
+    "name": "icelake",
+    "repos": 7,
+    "files": 39,
+    "pct_of_repos": 1.1,
+    "pct_of_files": 0.83
+   },
+   {
+    "name": "x86_64_v2",
+    "repos": 7,
+    "files": 19,
+    "pct_of_repos": 1.1,
+    "pct_of_files": 0.4
+   },
+   {
+    "name": "sapphirerapids",
+    "repos": 6,
+    "files": 13,
+    "pct_of_repos": 0.94,
+    "pct_of_files": 0.28
+   },
+   {
+    "name": "m1",
+    "repos": 5,
+    "files": 29,
+    "pct_of_repos": 0.79,
+    "pct_of_files": 0.62
+   },
+   {
+    "name": "neoverse_v1",
+    "repos": 5,
+    "files": 11,
+    "pct_of_repos": 0.79,
+    "pct_of_files": 0.23
+   },
+   {
+    "name": "neoverse_v2",
+    "repos": 5,
+    "files": 5,
+    "pct_of_repos": 0.79,
+    "pct_of_files": 0.11
+   },
+   {
+    "name": "power9le",
+    "repos": 4,
+    "files": 14,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.3
+   },
+   {
+    "name": "broadwell",
+    "repos": 4,
+    "files": 13,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.28
+   },
+   {
+    "name": "cray-sles15-zen2",
+    "repos": 4,
+    "files": 11,
+    "pct_of_repos": 0.63,
+    "pct_of_files": 0.23
+   },
+   {
+    "name": "haswell",
+    "repos": 3,
+    "files": 52,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 1.11
+   },
+   {
+    "name": "linux-sles15-x86_64",
+    "repos": 3,
+    "files": 20,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.43
+   },
+   {
+    "name": "skylake_avx512",
+    "repos": 3,
+    "files": 20,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.43
+   },
+   {
+    "name": "cascadelake",
+    "repos": 3,
+    "files": 15,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.32
+   },
+   {
+    "name": "cray-sles15-zen3",
+    "repos": 3,
+    "files": 11,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.23
+   },
+   {
+    "name": "any",
+    "repos": 3,
+    "files": 10,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.21
+   },
+   {
+    "name": "zen5",
+    "repos": 3,
+    "files": 8,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.17
+   },
+   {
+    "name": "zen",
+    "repos": 3,
+    "files": 6,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.13
+   },
+   {
+    "name": "linux-ubuntu20",
+    "repos": 3,
+    "files": 4,
+    "pct_of_repos": 0.47,
+    "pct_of_files": 0.09
+   },
+   {
+    "name": "linux-None-zen3",
+    "repos": 2,
+    "files": 26,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.55
+   },
+   {
+    "name": "cray-cnl7-haswell",
+    "repos": 2,
+    "files": 11,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.23
+   },
+   {
+    "name": "graviton2",
+    "repos": 2,
+    "files": 8,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.17
+   },
+   {
+    "name": "mic_knl",
+    "repos": 2,
+    "files": 7,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.15
+   },
+   {
+    "name": "linux-ubuntu18",
+    "repos": 2,
+    "files": 5,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.11
+   },
+   {
+    "name": "a64fx",
+    "repos": 2,
+    "files": 4,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.09
+   },
+   {
+    "name": "neoverse_n1",
+    "repos": 2,
+    "files": 4,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.09
+   },
+   {
+    "name": "cray-None-mic_knl",
+    "repos": 2,
+    "files": 3,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "cray-cnl7-mic_knl",
+    "repos": 2,
+    "files": 3,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "cray-sles15-x86_64",
+    "repos": 2,
+    "files": 3,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "cray-sles15-zen",
+    "repos": 2,
+    "files": 3,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.06
+   },
+   {
+    "name": "core2",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 0.31,
+    "pct_of_files": 0.04
+   }
+  ],
+  "unify": [
+   {
+    "name": "true",
+    "repos": 348,
+    "files": 1199,
+    "pct_of_repos": 54.72,
+    "pct_of_files": 25.48
+   },
+   {
+    "name": "(not set)",
+    "repos": 231,
+    "files": 2660,
+    "pct_of_repos": 36.32,
+    "pct_of_files": 56.54
+   },
+   {
+    "name": "when_possible",
+    "repos": 85,
+    "files": 295,
+    "pct_of_repos": 13.36,
+    "pct_of_files": 6.27
+   },
+   {
+    "name": "false",
+    "repos": 60,
+    "files": 551,
+    "pct_of_repos": 9.43,
+    "pct_of_files": 11.71
+   }
+  ]
+ },
+ "spack_lock": {
+  "files": 283,
+  "unique_files": 280,
+  "repos": 90,
+  "compiler": [
+   {
+    "name": "(none named)",
+    "repos": 50,
+    "files": 114,
+    "pct_of_repos": 55.56,
+    "pct_of_files": 40.28
+   },
+   {
+    "name": "gcc",
+    "repos": 41,
+    "files": 165,
+    "pct_of_repos": 45.56,
+    "pct_of_files": 58.3
+   },
+   {
+    "name": "nvhpc",
+    "repos": 6,
+    "files": 21,
+    "pct_of_repos": 6.67,
+    "pct_of_files": 7.42
+   },
+   {
+    "name": "intel",
+    "repos": 5,
+    "files": 15,
+    "pct_of_repos": 5.56,
+    "pct_of_files": 5.3
+   },
+   {
+    "name": "clang",
+    "repos": 3,
+    "files": 12,
+    "pct_of_repos": 3.33,
+    "pct_of_files": 4.24
+   },
+   {
+    "name": "cce",
+    "repos": 3,
+    "files": 11,
+    "pct_of_repos": 3.33,
+    "pct_of_files": 3.89
+   },
+   {
+    "name": "oneapi",
+    "repos": 3,
+    "files": 7,
+    "pct_of_repos": 3.33,
+    "pct_of_files": 2.47
+   },
+   {
+    "name": "pgi",
+    "repos": 2,
+    "files": 6,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 2.12
+   },
+   {
+    "name": "xl",
+    "repos": 1,
+    "files": 5,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 1.77
+   },
+   {
+    "name": "aocc",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   },
+   {
+    "name": "apple-clang",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   }
+  ],
+  "gpu variant": [
+   {
+    "name": "(any)",
+    "repos": 26,
+    "files": 112,
+    "pct_of_repos": 28.89,
+    "pct_of_files": 39.58
+   },
+   {
+    "name": "+cuda",
+    "repos": 26,
+    "files": 104,
+    "pct_of_repos": 28.89,
+    "pct_of_files": 36.75
+   },
+   {
+    "name": "+rocm",
+    "repos": 4,
+    "files": 9,
+    "pct_of_repos": 4.44,
+    "pct_of_files": 3.18
+   }
+  ],
+  "mpi": [
+   {
+    "name": "openmpi",
+    "repos": 44,
+    "files": 70,
+    "pct_of_repos": 48.89,
+    "pct_of_files": 24.73
+   },
+   {
+    "name": "(none named)",
+    "repos": 33,
+    "files": 68,
+    "pct_of_repos": 36.67,
+    "pct_of_files": 24.03
+   },
+   {
+    "name": "nvhpc",
+    "repos": 16,
+    "files": 26,
+    "pct_of_repos": 17.78,
+    "pct_of_files": 9.19
+   },
+   {
+    "name": "mpich",
+    "repos": 15,
+    "files": 97,
+    "pct_of_repos": 16.67,
+    "pct_of_files": 34.28
+   },
+   {
+    "name": "cray-mpich",
+    "repos": 15,
+    "files": 32,
+    "pct_of_repos": 16.67,
+    "pct_of_files": 11.31
+   },
+   {
+    "name": "spectrum-mpi",
+    "repos": 5,
+    "files": 9,
+    "pct_of_repos": 5.56,
+    "pct_of_files": 3.18
+   },
+   {
+    "name": "intel-oneapi-mpi",
+    "repos": 3,
+    "files": 7,
+    "pct_of_repos": 3.33,
+    "pct_of_files": 2.47
+   },
+   {
+    "name": "hpcx-mpi",
+    "repos": 2,
+    "files": 5,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 1.77
+   },
+   {
+    "name": "mvapich2",
+    "repos": 1,
+    "files": 11,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 3.89
+   }
+  ],
+  "os": [
+   {
+    "name": "ubuntu24.04",
+    "repos": 15,
+    "files": 80,
+    "pct_of_repos": 16.67,
+    "pct_of_files": 28.27
+   },
+   {
+    "name": "sles15",
+    "repos": 11,
+    "files": 30,
+    "pct_of_repos": 12.22,
+    "pct_of_files": 10.6
+   },
+   {
+    "name": "rhel9",
+    "repos": 10,
+    "files": 14,
+    "pct_of_repos": 11.11,
+    "pct_of_files": 4.95
+   },
+   {
+    "name": "centos7",
+    "repos": 9,
+    "files": 20,
+    "pct_of_repos": 10.0,
+    "pct_of_files": 7.07
+   },
+   {
+    "name": "ubuntu20.04",
+    "repos": 9,
+    "files": 16,
+    "pct_of_repos": 10.0,
+    "pct_of_files": 5.65
+   },
+   {
+    "name": "ubuntu22.04",
+    "repos": 8,
+    "files": 28,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 9.89
+   },
+   {
+    "name": "rhel7",
+    "repos": 8,
+    "files": 11,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 3.89
+   },
+   {
+    "name": "rhel8",
+    "repos": 7,
+    "files": 18,
+    "pct_of_repos": 7.78,
+    "pct_of_files": 6.36
+   },
+   {
+    "name": "rocky8",
+    "repos": 7,
+    "files": 8,
+    "pct_of_repos": 7.78,
+    "pct_of_files": 2.83
+   },
+   {
+    "name": "arch",
+    "repos": 4,
+    "files": 5,
+    "pct_of_repos": 4.44,
+    "pct_of_files": 1.77
+   },
+   {
+    "name": "centos8",
+    "repos": 3,
+    "files": 14,
+    "pct_of_repos": 3.33,
+    "pct_of_files": 4.95
+   },
+   {
+    "name": "almalinux10",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "mojave",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "oracle8",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "rocky9",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "sequoia",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "ubuntu23.10",
+    "repos": 1,
+    "files": 12,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 4.24
+   },
+   {
+    "name": "ubuntu23.04",
+    "repos": 1,
+    "files": 5,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 1.77
+   },
+   {
+    "name": "ubuntu26.04",
+    "repos": 1,
+    "files": 4,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 1.41
+   },
+   {
+    "name": "almalinux9",
+    "repos": 1,
+    "files": 2,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "cnl7",
+    "repos": 1,
+    "files": 2,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "ubuntu18.04",
+    "repos": 1,
+    "files": 2,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "almalinux8",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   },
+   {
+    "name": "debian11",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   },
+   {
+    "name": "fedora35",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   },
+   {
+    "name": "fedora36",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   },
+   {
+    "name": "fedora37",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   },
+   {
+    "name": "linuxmint22",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   },
+   {
+    "name": "opensuse15",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   },
+   {
+    "name": "pop22",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   },
+   {
+    "name": "ubuntu19.04",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   }
+  ],
+  "package": [
+   {
+    "name": "bzip2",
+    "repos": 82,
+    "files": 253,
+    "pct_of_repos": 91.11,
+    "pct_of_files": 89.4
+   },
+   {
+    "name": "ncurses",
+    "repos": 81,
+    "files": 257,
+    "pct_of_repos": 90.0,
+    "pct_of_files": 90.81
+   },
+   {
+    "name": "cmake",
+    "repos": 80,
+    "files": 260,
+    "pct_of_repos": 88.89,
+    "pct_of_files": 91.87
+   },
+   {
+    "name": "perl",
+    "repos": 80,
+    "files": 255,
+    "pct_of_repos": 88.89,
+    "pct_of_files": 90.11
+   },
+   {
+    "name": "diffutils",
+    "repos": 80,
+    "files": 251,
+    "pct_of_repos": 88.89,
+    "pct_of_files": 88.69
+   },
+   {
+    "name": "readline",
+    "repos": 79,
+    "files": 251,
+    "pct_of_repos": 87.78,
+    "pct_of_files": 88.69
+   },
+   {
+    "name": "gdbm",
+    "repos": 78,
+    "files": 250,
+    "pct_of_repos": 86.67,
+    "pct_of_files": 88.34
+   },
+   {
+    "name": "xz",
+    "repos": 76,
+    "files": 240,
+    "pct_of_repos": 84.44,
+    "pct_of_files": 84.81
+   },
+   {
+    "name": "openssl",
+    "repos": 75,
+    "files": 244,
+    "pct_of_repos": 83.33,
+    "pct_of_files": 86.22
+   },
+   {
+    "name": "libiconv",
+    "repos": 74,
+    "files": 236,
+    "pct_of_repos": 82.22,
+    "pct_of_files": 83.39
+   },
+   {
+    "name": "berkeley-db",
+    "repos": 74,
+    "files": 227,
+    "pct_of_repos": 82.22,
+    "pct_of_files": 80.21
+   },
+   {
+    "name": "libxml2",
+    "repos": 73,
+    "files": 237,
+    "pct_of_repos": 81.11,
+    "pct_of_files": 83.75
+   },
+   {
+    "name": "gmake",
+    "repos": 73,
+    "files": 227,
+    "pct_of_repos": 81.11,
+    "pct_of_files": 80.21
+   },
+   {
+    "name": "gettext",
+    "repos": 70,
+    "files": 219,
+    "pct_of_repos": 77.78,
+    "pct_of_files": 77.39
+   },
+   {
+    "name": "zstd",
+    "repos": 70,
+    "files": 210,
+    "pct_of_repos": 77.78,
+    "pct_of_files": 74.2
+   },
+   {
+    "name": "m4",
+    "repos": 68,
+    "files": 231,
+    "pct_of_repos": 75.56,
+    "pct_of_files": 81.63
+   },
+   {
+    "name": "python",
+    "repos": 67,
+    "files": 213,
+    "pct_of_repos": 74.44,
+    "pct_of_files": 75.27
+   },
+   {
+    "name": "pkgconf",
+    "repos": 66,
+    "files": 232,
+    "pct_of_repos": 73.33,
+    "pct_of_files": 81.98
+   },
+   {
+    "name": "libtool",
+    "repos": 66,
+    "files": 219,
+    "pct_of_repos": 73.33,
+    "pct_of_files": 77.39
+   },
+   {
+    "name": "autoconf",
+    "repos": 66,
+    "files": 214,
+    "pct_of_repos": 73.33,
+    "pct_of_files": 75.62
+   },
+   {
+    "name": "automake",
+    "repos": 66,
+    "files": 214,
+    "pct_of_repos": 73.33,
+    "pct_of_files": 75.62
+   },
+   {
+    "name": "tar",
+    "repos": 65,
+    "files": 210,
+    "pct_of_repos": 72.22,
+    "pct_of_files": 74.2
+   },
+   {
+    "name": "gcc-runtime",
+    "repos": 63,
+    "files": 166,
+    "pct_of_repos": 70.0,
+    "pct_of_files": 58.66
+   },
+   {
+    "name": "sqlite",
+    "repos": 62,
+    "files": 203,
+    "pct_of_repos": 68.89,
+    "pct_of_files": 71.73
+   },
+   {
+    "name": "expat",
+    "repos": 62,
+    "files": 201,
+    "pct_of_repos": 68.89,
+    "pct_of_files": 71.02
+   },
+   {
+    "name": "libbsd",
+    "repos": 62,
+    "files": 200,
+    "pct_of_repos": 68.89,
+    "pct_of_files": 70.67
+   },
+   {
+    "name": "zlib-ng",
+    "repos": 62,
+    "files": 160,
+    "pct_of_repos": 68.89,
+    "pct_of_files": 56.54
+   },
+   {
+    "name": "curl",
+    "repos": 61,
+    "files": 213,
+    "pct_of_repos": 67.78,
+    "pct_of_files": 75.27
+   },
+   {
+    "name": "glibc",
+    "repos": 61,
+    "files": 150,
+    "pct_of_repos": 67.78,
+    "pct_of_files": 53.0
+   },
+   {
+    "name": "libffi",
+    "repos": 59,
+    "files": 199,
+    "pct_of_repos": 65.56,
+    "pct_of_files": 70.32
+   },
+   {
+    "name": "util-linux-uuid",
+    "repos": 59,
+    "files": 178,
+    "pct_of_repos": 65.56,
+    "pct_of_files": 62.9
+   },
+   {
+    "name": "findutils",
+    "repos": 58,
+    "files": 194,
+    "pct_of_repos": 64.44,
+    "pct_of_files": 68.55
+   },
+   {
+    "name": "libmd",
+    "repos": 57,
+    "files": 172,
+    "pct_of_repos": 63.33,
+    "pct_of_files": 60.78
+   },
+   {
+    "name": "gcc",
+    "repos": 57,
+    "files": 130,
+    "pct_of_repos": 63.33,
+    "pct_of_files": 45.94
+   },
+   {
+    "name": "libsigsegv",
+    "repos": 56,
+    "files": 199,
+    "pct_of_repos": 62.22,
+    "pct_of_files": 70.32
+   },
+   {
+    "name": "util-macros",
+    "repos": 55,
+    "files": 191,
+    "pct_of_repos": 61.11,
+    "pct_of_files": 67.49
+   },
+   {
+    "name": "py-setuptools",
+    "repos": 54,
+    "files": 156,
+    "pct_of_repos": 60.0,
+    "pct_of_files": 55.12
+   },
+   {
+    "name": "pigz",
+    "repos": 52,
+    "files": 163,
+    "pct_of_repos": 57.78,
+    "pct_of_files": 57.6
+   },
+   {
+    "name": "py-pip",
+    "repos": 52,
+    "files": 136,
+    "pct_of_repos": 57.78,
+    "pct_of_files": 48.06
+   },
+   {
+    "name": "hwloc",
+    "repos": 51,
+    "files": 164,
+    "pct_of_repos": 56.67,
+    "pct_of_files": 57.95
+   }
+  ],
+  "root package": [
+   {
+    "name": "cmake",
+    "repos": 37,
+    "files": 73,
+    "pct_of_repos": 41.11,
+    "pct_of_files": 25.8
+   },
+   {
+    "name": "openmpi",
+    "repos": 29,
+    "files": 42,
+    "pct_of_repos": 32.22,
+    "pct_of_files": 14.84
+   },
+   {
+    "name": "python",
+    "repos": 26,
+    "files": 62,
+    "pct_of_repos": 28.89,
+    "pct_of_files": 21.91
+   },
+   {
+    "name": "cuda",
+    "repos": 20,
+    "files": 36,
+    "pct_of_repos": 22.22,
+    "pct_of_files": 12.72
+   },
+   {
+    "name": "hdf5",
+    "repos": 19,
+    "files": 42,
+    "pct_of_repos": 21.11,
+    "pct_of_files": 14.84
+   },
+   {
+    "name": "openblas",
+    "repos": 16,
+    "files": 31,
+    "pct_of_repos": 17.78,
+    "pct_of_files": 10.95
+   },
+   {
+    "name": "fftw",
+    "repos": 15,
+    "files": 29,
+    "pct_of_repos": 16.67,
+    "pct_of_files": 10.25
+   },
+   {
+    "name": "gcc",
+    "repos": 15,
+    "files": 25,
+    "pct_of_repos": 16.67,
+    "pct_of_files": 8.83
+   },
+   {
+    "name": "git",
+    "repos": 13,
+    "files": 29,
+    "pct_of_repos": 14.44,
+    "pct_of_files": 10.25
+   },
+   {
+    "name": "nvhpc",
+    "repos": 13,
+    "files": 21,
+    "pct_of_repos": 14.44,
+    "pct_of_files": 7.42
+   },
+   {
+    "name": "parallel-netcdf",
+    "repos": 12,
+    "files": 27,
+    "pct_of_repos": 13.33,
+    "pct_of_files": 9.54
+   },
+   {
+    "name": "curl",
+    "repos": 12,
+    "files": 15,
+    "pct_of_repos": 13.33,
+    "pct_of_files": 5.3
+   },
+   {
+    "name": "ninja",
+    "repos": 11,
+    "files": 38,
+    "pct_of_repos": 12.22,
+    "pct_of_files": 13.43
+   },
+   {
+    "name": "tmux",
+    "repos": 11,
+    "files": 24,
+    "pct_of_repos": 12.22,
+    "pct_of_files": 8.48
+   },
+   {
+    "name": "darshan-runtime",
+    "repos": 11,
+    "files": 19,
+    "pct_of_repos": 12.22,
+    "pct_of_files": 6.71
+   },
+   {
+    "name": "eigen",
+    "repos": 11,
+    "files": 19,
+    "pct_of_repos": 12.22,
+    "pct_of_files": 6.71
+   },
+   {
+    "name": "openssl",
+    "repos": 11,
+    "files": 11,
+    "pct_of_repos": 12.22,
+    "pct_of_files": 3.89
+   },
+   {
+    "name": "boost",
+    "repos": 10,
+    "files": 25,
+    "pct_of_repos": 11.11,
+    "pct_of_files": 8.83
+   },
+   {
+    "name": "darshan-util",
+    "repos": 10,
+    "files": 23,
+    "pct_of_repos": 11.11,
+    "pct_of_files": 8.13
+   },
+   {
+    "name": "cudnn",
+    "repos": 10,
+    "files": 17,
+    "pct_of_repos": 11.11,
+    "pct_of_files": 6.01
+   },
+   {
+    "name": "netlib-scalapack",
+    "repos": 9,
+    "files": 23,
+    "pct_of_repos": 10.0,
+    "pct_of_files": 8.13
+   },
+   {
+    "name": "nco",
+    "repos": 9,
+    "files": 20,
+    "pct_of_repos": 10.0,
+    "pct_of_files": 7.07
+   },
+   {
+    "name": "py-numpy",
+    "repos": 9,
+    "files": 20,
+    "pct_of_repos": 10.0,
+    "pct_of_files": 7.07
+   },
+   {
+    "name": "libpng",
+    "repos": 9,
+    "files": 13,
+    "pct_of_repos": 10.0,
+    "pct_of_files": 4.59
+   },
+   {
+    "name": "googletest",
+    "repos": 8,
+    "files": 28,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 9.89
+   },
+   {
+    "name": "petsc",
+    "repos": 8,
+    "files": 25,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 8.83
+   },
+   {
+    "name": "adios2",
+    "repos": 8,
+    "files": 23,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 8.13
+   },
+   {
+    "name": "gnuplot",
+    "repos": 8,
+    "files": 23,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 8.13
+   },
+   {
+    "name": "kokkos",
+    "repos": 8,
+    "files": 23,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 8.13
+   },
+   {
+    "name": "netcdf-c",
+    "repos": 8,
+    "files": 21,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 7.42
+   },
+   {
+    "name": "netcdf-fortran",
+    "repos": 8,
+    "files": 21,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 7.42
+   },
+   {
+    "name": "r",
+    "repos": 8,
+    "files": 21,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 7.42
+   },
+   {
+    "name": "mpich",
+    "repos": 8,
+    "files": 16,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 5.65
+   },
+   {
+    "name": "hpctoolkit",
+    "repos": 8,
+    "files": 14,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 4.95
+   },
+   {
+    "name": "py-pip",
+    "repos": 8,
+    "files": 14,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 4.95
+   },
+   {
+    "name": "py-pandas",
+    "repos": 8,
+    "files": 12,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 4.24
+   },
+   {
+    "name": "neovim",
+    "repos": 8,
+    "files": 8,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 2.83
+   },
+   {
+    "name": "hypre",
+    "repos": 7,
+    "files": 22,
+    "pct_of_repos": 7.78,
+    "pct_of_files": 7.77
+   },
+   {
+    "name": "superlu-dist",
+    "repos": 7,
+    "files": 22,
+    "pct_of_repos": 7.78,
+    "pct_of_files": 7.77
+   },
+   {
+    "name": "lammps",
+    "repos": 7,
+    "files": 21,
+    "pct_of_repos": 7.78,
+    "pct_of_files": 7.42
+   }
+  ],
+  "size": [
+   {
+    "name": "21-100",
+    "repos": 58,
+    "files": 163,
+    "pct_of_repos": 64.44,
+    "pct_of_files": 57.6
+   },
+   {
+    "name": "more than 100",
+    "repos": 31,
+    "files": 93,
+    "pct_of_repos": 34.44,
+    "pct_of_files": 32.86
+   },
+   {
+    "name": "6-20",
+    "repos": 14,
+    "files": 20,
+    "pct_of_repos": 15.56,
+    "pct_of_files": 7.07
+   },
+   {
+    "name": "2-5",
+    "repos": 6,
+    "files": 6,
+    "pct_of_repos": 6.67,
+    "pct_of_files": 2.12
+   },
+   {
+    "name": "1",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   }
+  ],
+  "target": [
+   {
+    "name": "x86_64",
+    "repos": 42,
+    "files": 97,
+    "pct_of_repos": 46.67,
+    "pct_of_files": 34.28
+   },
+   {
+    "name": "x86_64_v3",
+    "repos": 22,
+    "files": 50,
+    "pct_of_repos": 24.44,
+    "pct_of_files": 17.67
+   },
+   {
+    "name": "icelake",
+    "repos": 12,
+    "files": 18,
+    "pct_of_repos": 13.33,
+    "pct_of_files": 6.36
+   },
+   {
+    "name": "skylake",
+    "repos": 10,
+    "files": 11,
+    "pct_of_repos": 11.11,
+    "pct_of_files": 3.89
+   },
+   {
+    "name": "zen2",
+    "repos": 8,
+    "files": 22,
+    "pct_of_repos": 8.89,
+    "pct_of_files": 7.77
+   },
+   {
+    "name": "zen3",
+    "repos": 6,
+    "files": 9,
+    "pct_of_repos": 6.67,
+    "pct_of_files": 3.18
+   },
+   {
+    "name": "cascadelake",
+    "repos": 5,
+    "files": 8,
+    "pct_of_repos": 5.56,
+    "pct_of_files": 2.83
+   },
+   {
+    "name": "x86_64_v4",
+    "repos": 5,
+    "files": 8,
+    "pct_of_repos": 5.56,
+    "pct_of_files": 2.83
+   },
+   {
+    "name": "zen5",
+    "repos": 5,
+    "files": 8,
+    "pct_of_repos": 5.56,
+    "pct_of_files": 2.83
+   },
+   {
+    "name": "zen",
+    "repos": 5,
+    "files": 6,
+    "pct_of_repos": 5.56,
+    "pct_of_files": 2.12
+   },
+   {
+    "name": "sapphirerapids",
+    "repos": 5,
+    "files": 5,
+    "pct_of_repos": 5.56,
+    "pct_of_files": 1.77
+   },
+   {
+    "name": "haswell",
+    "repos": 4,
+    "files": 13,
+    "pct_of_repos": 4.44,
+    "pct_of_files": 4.59
+   },
+   {
+    "name": "skylake_avx512",
+    "repos": 4,
+    "files": 10,
+    "pct_of_repos": 4.44,
+    "pct_of_files": 3.53
+   },
+   {
+    "name": "power9le",
+    "repos": 4,
+    "files": 6,
+    "pct_of_repos": 4.44,
+    "pct_of_files": 2.12
+   },
+   {
+    "name": "zen4",
+    "repos": 3,
+    "files": 63,
+    "pct_of_repos": 3.33,
+    "pct_of_files": 22.26
+   },
+   {
+    "name": "broadwell",
+    "repos": 3,
+    "files": 11,
+    "pct_of_repos": 3.33,
+    "pct_of_files": 3.89
+   },
+   {
+    "name": "x86_64_v2",
+    "repos": 3,
+    "files": 8,
+    "pct_of_repos": 3.33,
+    "pct_of_files": 2.83
+   },
+   {
+    "name": "aarch64",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "m1",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "neoverse_v2",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "sandybridge",
+    "repos": 2,
+    "files": 2,
+    "pct_of_repos": 2.22,
+    "pct_of_files": 0.71
+   },
+   {
+    "name": "ivybridge",
+    "repos": 1,
+    "files": 5,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 1.77
+   },
+   {
+    "name": "ppc64le",
+    "repos": 1,
+    "files": 5,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 1.77
+   },
+   {
+    "name": "mic_knl",
+    "repos": 1,
+    "files": 1,
+    "pct_of_repos": 1.11,
+    "pct_of_files": 0.35
+   }
+  ]
+ }
+}

@@ -15,14 +15,11 @@ import argparse
 import csv
 import json
 import os
-import sys
 import time
 
 from dataset import _close, _gzip_writer, _sha256, open_ro, permalink, write_repos
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                "..", "experiments", "spack"))
-from analyze import read_lock, read_yaml  # noqa: E402
+from spack_stats import read_lock, read_yaml
 
 FIELDS = {
     "blob_sha": "git blob SHA-1 of the file content; the file's identity",
@@ -31,7 +28,7 @@ FIELDS = {
     "content": "the file text (UTF-8, undecodable bytes replaced)",
     "n_occurrences": "number of (repository, path) places this exact content was found",
     "occurrences": "list of {repo, commit, path, url, license}; url is a permalink at the scanned commit",
-    "parsed": "what experiments/spack/analyze.py read from the file, or null if it could not be read",
+    "parsed": "what spack_stats.py read from the file, or null if it could not be read",
 }
 PARSED = {
     "packages": "spack.yaml: packages asked for in specs; spack.lock: every package in the resolved build",
