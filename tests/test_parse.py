@@ -158,3 +158,24 @@ def test_ignored_directive_lines_after_first_command():
     text = 'echo "Use job_runner instead"\nexit\n#!/bin/bash\n#SBATCH --nodes=1\n#SBATCH --time=96:00:00\n'
     labels = parse.parse(text, ["slurm"])["slurm"]
     assert labels["nodes"] is None and labels["ignored_directive_lines"] == 2
+
+
+def test_memory_units_with_and_without_b():
+    for text, mib in (("8G", 8192), ("8GB", 8192), ("8gb", 8192), ("4000M", 4000), ("4000MB", 4000),
+                      ("12288", 12288), ("1T", 1024 ** 2), ("1tb", 1024 ** 2)):
+        assert parse.slurm_mib(text) == mib, text
+    assert parse.slurm_mib("8GiB") is None and parse.slurm_mib("${MEM}") is None
+    for text, mib in (("8gb", 8192), ("8G", 8192), ("12g", 12288), ("400Mb", 400), ("400m", 400),
+                      ("1048576", 1), ("2048kb", 2)):
+        assert parse.pbs_mib(text) == mib, text
+    assert parse.pbs_mib("1.5gb") is None
+
+
+def test_pbs_job_wide_ncpus_is_one_chunk():
+    labels = parse.parse("#!/bin/bash\n#PBS -l walltime=01:00:00\n#PBS -l mem=32GB\n#PBS -l ncpus=6\necho hi\n",
+                         ["pbs"])["pbs"]
+    assert labels["chunks"] == [{"count": 1, "resources": {"ncpus": "6"}}]
+    assert labels["memory"] == [{"mib": 32768.0, "per": "job"}]
+    assert "_job_ncpus" not in labels
+    with_nodes = parse.parse("#!/bin/bash\n#PBS -l nodes=2:ppn=8\n#PBS -l ncpus=16\necho hi\n", ["pbs"])["pbs"]
+    assert not with_nodes["chunks"] and "_job_ncpus" not in with_nodes

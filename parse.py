@@ -5,7 +5,7 @@ import os
 import re
 import shlex
 
-PARSER_VERSION = "1"
+PARSER_VERSION = "2"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -112,20 +112,28 @@ def flux_seconds(text):
 
 
 def slurm_mib(text):
-    """MiB for Slurm sizes: default unit MiB, suffix K|M|G|T."""
-    m = re.fullmatch(r"(\d+(?:\.\d+)?)([KMGTkmgt]?)", text.strip())
+    """MiB for Slurm sizes: default unit MiB, suffix K|M|G|T, each with an optional B.
+
+    The forms are those of str_to_mbytes in Slurm's src/common/proc_args.c: 8G and 8GB
+    are the same request.
+    """
+    m = re.fullmatch(r"(\d+(?:\.\d+)?)(?:([KMGTkmgt])[Bb]?)?", text.strip())
     if not m:
         return None
-    scale = {"": 1, "K": 1 / 1024, "M": 1, "G": 1024, "T": 1024 ** 2}[m.group(2).upper()]
+    scale = {"": 1, "K": 1 / 1024, "M": 1, "G": 1024, "T": 1024 ** 2}[(m.group(2) or "").upper()]
     return float(m.group(1)) * scale
 
 
 def pbs_mib(text):
-    """MiB for PBS sizes: plain integer is bytes, suffixes b|kb|mb|gb|tb."""
-    m = re.fullmatch(r"(\d+)(b|kb|mb|gb|tb)?", text.strip().lower())
+    """MiB for PBS sizes: plain integer is bytes, suffixes b|kb|mb|gb|tb.
+
+    The b may be left off (8g is 8gb), as people write it and Torque reads it.
+    """
+    m = re.fullmatch(r"(\d+)(b|[kmgt]b?)?", text.strip().lower())
     if not m:
         return None
-    scale = {None: 1, "b": 1, "kb": 1024, "mb": 1024 ** 2, "gb": 1024 ** 3, "tb": 1024 ** 4}
+    scale = {None: 1, "b": 1, "k": 1024, "m": 1024 ** 2, "g": 1024 ** 3, "t": 1024 ** 4}
+    scale.update({k + "b": v for k, v in list(scale.items()) if k and k != "b"})
     return int(m.group(1)) * scale[m.group(2)] / 1024 ** 2
 
 
@@ -392,6 +400,8 @@ def _pbs_resources(value, labels):
                 labels["gpus"].append({"count": gpus.pop(), "per": "node", "type": None})
         elif key == "mem" and pbs_mib(val) is not None:
             labels["memory"].append({"mib": pbs_mib(val), "per": "job"})
+        elif key == "ncpus" and val.isdigit():
+            labels["_job_ncpus"] = val
         elif key == "place" and "excl" in val.split(":"):
             labels["exclusive"] = True
 
@@ -422,6 +432,11 @@ def parse_pbs(text):
                 labels["email"] = v
             elif opt == "W" and v.startswith("depend="):
                 labels["dependency"] = v[len("depend="):]
+    # A job-wide -l ncpus=N with no select and no nodes is the old form of
+    # select=1:ncpus=N, and PBS turns it into that chunk.
+    ncpus = labels.pop("_job_ncpus", None)
+    if ncpus and not labels["chunks"] and not labels["nodes"]:
+        labels["chunks"] = [{"count": 1, "resources": {"ncpus": ncpus}}]
     return labels
 
 

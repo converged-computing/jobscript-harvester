@@ -53,3 +53,27 @@ def managers(counts):
     """Return the sorted set of managers with a confident signal in counts."""
     confident = {f"{name}_directive" for name in DIRECTIVES} | {"flux_directive"}
     return sorted({key.split("_")[0] for key in counts if key in confident})
+
+
+# Spack environments are found by file name, not by a line in the file:
+#   spack.yaml  the environment as written (top-level key "spack:", or "env:"
+#               in old versions of Spack)
+#   spack.lock  the same environment after Spack has resolved it: every
+#               package with its version, compiler, variants and CPU target
+SPACK_FILES = {"spack.yaml": "spack_env", "spack.yml": "spack_env", "spack.lock": "spack_lock"}
+SPACK_ENV_KEY = re.compile(r"^(spack|env)\s*:", re.MULTILINE)
+
+
+def spack_kind(path):
+    """Return "spack_env" or "spack_lock" if the file name is a Spack environment's."""
+    return SPACK_FILES.get(path.rsplit("/", 1)[-1])
+
+
+def detect_spack(path, text):
+    """Return {signal: 1} if the file at path is a Spack environment or lock file."""
+    kind = spack_kind(path)
+    if kind == "spack_env" and SPACK_ENV_KEY.search(text):
+        return {kind: 1}
+    if kind == "spack_lock" and ('"concrete_specs"' in text or '"roots"' in text):
+        return {kind: 1}
+    return {}
