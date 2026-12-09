@@ -1,5 +1,7 @@
 # jobscript-harvester
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25024583.svg)](https://doi.org/10.5281/zenodo.25024583)
+
 A corpus of Slurm, PBS, LSF, Cobalt, OAR, and Flux jobscripts from public GitHub repositories. Every script is stored with the repository, commit, and path it came from, the repository license, and labels parsed from its directives. This is a follow up to [jobspec-database](https://github.com/converged-computing/jobspec-database).
 
 The current harvest has about 783,000 unique scripts from 48,600 repositories.
