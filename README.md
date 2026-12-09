@@ -79,7 +79,7 @@ This writes the corpus to `dataset/` as plain files, so you don't need SQLite to
 - `repos.csv.gz` has one row per repository
 - `manifest.json` has counts and checksums
 
-Add `--scrub-emails` to remove email addresses. The database and `dataset/` are too large for git, so they are not in this repository.
+Add `--scrub-emails` to remove email addresses. Add `--dates dates.sqlite` to include `dates.csv.gz`, the first and last commit date of each file from `dates.py`. The database and `dataset/` are too large for git, so they are not in this repository.
 
 ## Explorer
 
