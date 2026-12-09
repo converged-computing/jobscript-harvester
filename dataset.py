@@ -193,6 +193,26 @@ def write_repos(db_path, path):
     return count
 
 
+DATE_COLUMNS = ["repo", "path", "first_commit", "last_commit", "changes"]
+
+
+def write_dates(dates_path, db_path, path):
+    """Write the first and last commit date of each occurrence that could be dated; return the row count."""
+    known = set(open_ro(db_path).execute("SELECT repo, path FROM occurrences"))
+    day = lambda ts: time.strftime("%Y-%m-%d", time.gmtime(ts)) if ts else ""
+    handles = _gzip_writer(path)
+    writer = csv.writer(handles[0])
+    writer.writerow(DATE_COLUMNS)
+    count = 0
+    for repo, file_path, first, last, changes in open_ro(dates_path).execute(
+            "SELECT repo, path, first_ts, last_ts, changes FROM files ORDER BY repo, path"):
+        if (repo, file_path) in known:
+            writer.writerow([repo, file_path, day(first), day(last), changes])
+            count += 1
+    _close(handles)
+    return count
+
+
 CARD = """# Jobscript corpus
 
 {scripts:,} unique workload-manager jobscripts ({occurrences:,} file occurrences) from {repos_with_scripts:,}
@@ -210,7 +230,7 @@ parsed from its directives. Built by [jobscript-harvester](../README.md) on {cre
 - `index.csv.gz`: one row per (script, manager) with flat metadata and labels, no content. `repo`,
   `path`, and `commit` give the first occurrence: `https://github.com/{{repo}}/blob/{{commit}}/{{path}}`.
 - `repos.csv.gz`: one row per discovered repository with license and scan status.
-- `manifest.json`: counts, field descriptions, and a SHA-256 per file.
+{dates_note}- `manifest.json`: counts, field descriptions, and a SHA-256 per file.
 
 ## Script record
 
@@ -244,12 +264,12 @@ def script(blob_sha):                                      # one record by SHA
 - License and other repository metadata are present for {repos_with_metadata:,} of {repos:,}
   discovered repositories ({licensed:,} with a recognized license). `license` is null where it was not fetched
   or the repository has none; a null license does not grant reuse rights.
-- Scripts can contain account names, email addresses, and home paths.
+- Scripts can contain account names{emails_caveat} and home paths.
 - Labels come only from directives the manager itself would read; see the project README.
 """
 
 
-def export(db_path, out, scrub_emails=False):
+def export(db_path, out, scrub_emails=False, dates_path=None):
     """Write the dataset to out and return the manifest."""
     os.makedirs(os.path.join(out, "scripts"), exist_ok=True)
     files, managers = [], {}
@@ -283,6 +303,9 @@ def export(db_path, out, scrub_emails=False):
     files.append({"name": "index.csv.gz", "records": index_count})
     files.append({"name": "repos.csv.gz",
                   "records": write_repos(db_path, os.path.join(out, "repos.csv.gz"))})
+    if dates_path:
+        files.append({"name": "dates.csv.gz",
+                      "records": write_dates(dates_path, db_path, os.path.join(out, "dates.csv.gz"))})
     for entry in files:
         path = os.path.join(out, entry["name"])
         entry["bytes"], entry["sha256"] = os.path.getsize(path), _sha256(path)
@@ -300,7 +323,7 @@ def export(db_path, out, scrub_emails=False):
                                   "AND license != 'NOASSERTION'"),
         "parser_version": one("SELECT MAX(parser_version) FROM labels"),
         "emails_scrubbed": scrub_emails, "script_fields": SCRIPT_FIELDS, "index_columns": INDEX_COLUMNS,
-        "files": files,
+        "date_columns": DATE_COLUMNS if dates_path else None, "files": files,
     }
     with open(os.path.join(out, "manifest.json"), "w") as fh:
         json.dump(manifest, fh, indent=1)
@@ -311,6 +334,11 @@ def export(db_path, out, scrub_emails=False):
             manager_table="\n".join(f"| {m} | {n:,} |" for m, n in manifest["scripts_by_manager"].items()),
             shards=sum(1 for f in files if f["name"].startswith("scripts/")), script_bytes=script_bytes,
             field_list="\n".join(f"- `{k}`: {v}" for k, v in SCRIPT_FIELDS.items()),
+            dates_note=("- `dates.csv.gz`: one row per (repo, path) occurrence that could be dated from git "
+                        "history, with the date\n  of the commit that first added the file, the date of the "
+                        "last commit that changed it, and the\n  number of commits that changed it. "
+                        "Built by dates.py.\n" if dates_path else ""),
+            emails_caveat="" if scrub_emails else ", email addresses,",
             scrub_note=("Email addresses were replaced with `[email removed]`, so `size` and `blob_sha` "
                         "describe the original file, not the scrubbed text." if scrub_emails else ""),
             repos_with_metadata=manifest["repos_with_metadata"], licensed=manifest["repos_with_license"],
@@ -325,8 +353,10 @@ def main():
     parser.add_argument("--out", default="dataset")
     parser.add_argument("--scrub-emails", action="store_true",
                         help="replace email addresses in content and labels")
+    parser.add_argument("--dates", default=None,
+                        help="dates.sqlite from dates.py; adds dates.csv.gz with first and last commit dates")
     args = parser.parse_args()
-    manifest = export(args.db, args.out, args.scrub_emails)
+    manifest = export(args.db, args.out, args.scrub_emails, args.dates)
     total = sum(f["bytes"] for f in manifest["files"])
     print(f"{manifest['scripts']:,} scripts in {len(manifest['files'])} files, "
           f"{total / 1e6:.0f} MB, largest {max(f['bytes'] for f in manifest['files']) / 1e6:.1f} MB")
